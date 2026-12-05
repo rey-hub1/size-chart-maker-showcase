@@ -4,16 +4,22 @@ Bikin size chart bergambar untuk **celana**, **baju**, dan **jaket**: isi ukuran
 sketsa flat lay langsung ikut berubah, lalu unduh PNG 1080 × 1350 px yang siap
 dikirim ke pelanggan lewat WhatsApp.
 
-Satu chart = satu ukuran. Belum ada grading S/M/L/XL.
+Satu chart memuat satu set ukuran. Belum ada grading S/M/L/XL.
 
-```bash
+[Coba Size Chart Maker](https://reyno-size-chart.vercel.app/)
+
+## Jalankan secara lokal
+
+Gunakan Node.js 20.9 atau lebih baru.
+
+```sh
 npm ci
 npm run dev
 ```
 
-Buka http://localhost:3000.
+Buka [localhost:3000](http://localhost:3000). Pilih jenis pakaian, isi kolom ukuran, lalu klik **Unduh PNG**. Gunakan `npm run lint` untuk pemeriksaan kode dan `npm run build` untuk membuat build produksi.
 
-## Struktur
+## Struktur proyek
 
 | Path | Isi |
 | --- | --- |
@@ -40,7 +46,7 @@ di dalam `<svg>` chart — keduanya hilang saat SVG dirender ke canvas.
 supaya input ekstrem tetap tergambar sebagai pakaian, tapi teks label selalu
 menampilkan angka asli yang diinput.
 
-## Menambah tipe garment baru
+## Menambah jenis pakaian
 
 1. Tambah entri di `data/garments.json` (`id`, `label`, `hint`, `example`, `fields`).
 2. Tambah `id` baru ke union `GarmentId` di `lib/types.ts`.
@@ -49,7 +55,7 @@ menampilkan angka asli yang diinput.
 
 UI tidak perlu disentuh — form dan tab dibangun dari JSON.
 
-## Rencana lanjutan: WhatsApp + AI
+## Rencana integrasi WhatsApp
 
 Belum dikerjakan. Jalur yang sudah disiapkan: tambah route handler
 `app/api/chart/route.ts` yang menerima `{ garment, measurements }`, panggil
@@ -61,3 +67,7 @@ endpoint itu. Key di `MeasureField.key` sengaja pakai snake_case Indonesia
 ## Tampilan
 
 ![Tampilan Size Chart Maker 1](screenshots/tampilan-1.webp)
+
+## Lisensi
+
+Kode sumber proyek ini memakai [lisensi MIT](LICENSE). Aset bawaan kerangka Next.js mengikuti ketentuan asalnya.
