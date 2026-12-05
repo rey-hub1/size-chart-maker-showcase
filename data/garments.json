@@ -1,0 +1,190 @@
+{
+  "garments": [
+    {
+      "id": "celana",
+      "label": "Celana",
+      "hint": "Diukur dalam posisi celana dibentang rata (flat lay).",
+      "example": "Kulot Linen Premium",
+      "fields": [
+        {
+          "key": "lebar_pinggang",
+          "label": "Lebar Pinggang",
+          "note": "Bentang rata, dari sisi ke sisi",
+          "unit": "cm",
+          "default": 20,
+          "min": 5,
+          "max": 80
+        },
+        {
+          "key": "lebar_pinggul",
+          "label": "Lebar Pinggul",
+          "note": "Bagian terlebar pinggul, bentang rata",
+          "unit": "cm",
+          "default": 30,
+          "min": 5,
+          "max": 90
+        },
+        {
+          "key": "panjang_depan",
+          "label": "Panjang Depan",
+          "note": "Dari pinggang sampai ujung kaki",
+          "unit": "cm",
+          "default": 70,
+          "min": 15,
+          "max": 140
+        },
+        {
+          "key": "panjang_belakang",
+          "label": "Panjang Belakang",
+          "note": "Dari pinggang belakang sampai ujung kaki",
+          "unit": "cm",
+          "default": 72,
+          "min": 15,
+          "max": 140
+        },
+        {
+          "key": "lebar_paha",
+          "label": "Lebar Paha",
+          "note": "Satu kaki, diukur tepat di bawah pesak",
+          "unit": "cm",
+          "default": 17,
+          "min": 4,
+          "max": 60
+        },
+        {
+          "key": "lebar_bawah",
+          "label": "Lebar Bawah Kaki",
+          "note": "Satu kaki, di ujung kaki",
+          "unit": "cm",
+          "default": 12,
+          "min": 4,
+          "max": 60
+        }
+      ]
+    },
+    {
+      "id": "baju",
+      "label": "Baju",
+      "hint": "Diukur dalam posisi baju dibentang rata (flat lay).",
+      "example": "Kaos Oversize Katun",
+      "fields": [
+        {
+          "key": "lebar_bahu",
+          "label": "Lebar Bahu",
+          "note": "Dari ujung bahu ke ujung bahu",
+          "unit": "cm",
+          "default": 42,
+          "min": 10,
+          "max": 90
+        },
+        {
+          "key": "lebar_dada",
+          "label": "Lebar Dada",
+          "note": "Bentang rata, 2 cm di bawah ketiak",
+          "unit": "cm",
+          "default": 50,
+          "min": 15,
+          "max": 100
+        },
+        {
+          "key": "panjang_badan",
+          "label": "Panjang Badan",
+          "note": "Dari titik bahu sampai kelim bawah",
+          "unit": "cm",
+          "default": 68,
+          "min": 20,
+          "max": 130
+        },
+        {
+          "key": "panjang_lengan",
+          "label": "Panjang Lengan",
+          "note": "Dari jahitan bahu sampai ujung lengan",
+          "unit": "cm",
+          "default": 22,
+          "min": 4,
+          "max": 90
+        },
+        {
+          "key": "lebar_lengan",
+          "label": "Lebar Ujung Lengan",
+          "note": "Bentang rata di ujung lengan",
+          "unit": "cm",
+          "default": 18,
+          "min": 4,
+          "max": 45
+        },
+        {
+          "key": "lebar_bawah",
+          "label": "Lebar Bawah",
+          "note": "Bentang rata di kelim bawah",
+          "unit": "cm",
+          "default": 50,
+          "min": 15,
+          "max": 100
+        }
+      ]
+    },
+    {
+      "id": "jaket",
+      "label": "Jaket",
+      "hint": "Diukur dalam posisi jaket dibentang rata, resleting tertutup.",
+      "example": "Bomber Basic",
+      "fields": [
+        {
+          "key": "lebar_bahu",
+          "label": "Lebar Bahu",
+          "note": "Dari ujung bahu ke ujung bahu",
+          "unit": "cm",
+          "default": 46,
+          "min": 10,
+          "max": 90
+        },
+        {
+          "key": "lebar_dada",
+          "label": "Lebar Dada",
+          "note": "Bentang rata, 2 cm di bawah ketiak",
+          "unit": "cm",
+          "default": 56,
+          "min": 15,
+          "max": 100
+        },
+        {
+          "key": "panjang_badan",
+          "label": "Panjang Badan",
+          "note": "Dari titik bahu sampai ujung rib bawah",
+          "unit": "cm",
+          "default": 66,
+          "min": 20,
+          "max": 130
+        },
+        {
+          "key": "panjang_lengan",
+          "label": "Panjang Lengan",
+          "note": "Dari jahitan bahu sampai ujung rib lengan",
+          "unit": "cm",
+          "default": 58,
+          "min": 4,
+          "max": 90
+        },
+        {
+          "key": "lebar_lengan",
+          "label": "Lebar Rib Lengan",
+          "note": "Bentang rata di ujung lengan",
+          "unit": "cm",
+          "default": 11,
+          "min": 4,
+          "max": 45
+        },
+        {
+          "key": "lebar_rib_bawah",
+          "label": "Lebar Rib Bawah",
+          "note": "Bentang rata di rib pinggang",
+          "unit": "cm",
+          "default": 44,
+          "min": 15,
+          "max": 100
+        }
+      ]
+    }
+  ]
+}
